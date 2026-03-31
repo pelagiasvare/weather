@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="dashboard-shell">
+      <section class="hero-panel">
+        <div class="hero-header">
+          <div>
+            <p class="eyebrow">Premium Weather</p>
+            <h1>Weather Dashboard</h1>
+          </div>
+          <div class="search-box">
+            <input id="cityInput" type="text" placeholder="Search city" aria-label="Search city">
+            <button id="searchBtn" type="button">Search</button>
+          </div>
+        </div>
+
+        <div class="glass-card main-card">
+          <div class="main-card-header">
+            <div>
+              <p class="city-label">Current location</p>
+              <h2 id="cityName">Search a city</h2>
+              <p id="localTime" class="city-time">--</p>
+            </div>
+            <div class="temp-badge">
+              <span id="temperature">--°C</span>
+            </div>
+          </div>
+
+          <div class="main-card-body">
+            <div class="weather-detail">
+              <img id="weatherIcon" src="" alt="Weather icon" class="weather-icon hidden">
+              <div>
+                <p class="weather-label">Weather</p>
+                <h3 id="description">Enter a city and hit search</h3>
+              </div>
+            </div>
+            <p id="message" class="status-message">Ready to fetch live weather.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid-panel">
+        <div class="forecast-panel glass-card">
+          <h3>4-Day Forecast</h3>
+          <div class="forecast-grid">
+            <article class="forecast-card">
+              <p>Mon</p>
+              <span>☀️</span>
+              <p>24 / 18°C</p>
+              <small>Sunny</small>
+            </article>
+            <article class="forecast-card">
+              <p>Tue</p>
+              <span>🌧️</span>
+              <p>22 / 17°C</p>
+              <small>Rain</small>
+            </article>
+            <article class="forecast-card">
+              <p>Wed</p>
+              <span>⛅</span>
+              <p>23 / 18°C</p>
+              <small>Cloudy</small>
+            </article>
+            <article class="forecast-card">
+              <p>Thu</p>
+              <span>🌩️</span>
+              <p>20 / 16°C</p>
+              <small>Storm</small>
+            </article>
+          </div>
+        </div>
+
+        <div class="mini-panel glass-card">
+          <h3>Nearby Cities</h3>
+          <div class="mini-grid">
+            <article class="mini-card">
+              <p>Bulawayo</p>
+              <div>
+                <span>🌤️</span>
+                <strong>27°C</strong>
+              </div>
+            </article>
+            <article class="mini-card">
+              <p>Chiredzi</p>
+              <div>
+                <span>🌧️</span>
+                <strong>19°C</strong>
+              </div>
+            </article>
+            <article class="mini-card">
+              <p>Victoria Falls</p>
+              <div>
+                <span>⛅</span>
+                <strong>22°C</strong>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
